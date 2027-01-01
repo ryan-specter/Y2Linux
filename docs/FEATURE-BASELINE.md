@@ -78,7 +78,7 @@ features that are in releases but tried on few players; they get Fixes, not grow
 
 **Playback**
 - FLAC, ALAC, MP3, AAC/M4A, Opus, Ogg Vorbis, WAV, AIFF, APE, WavPack.
-- Gapless, crossfade (up to 12 s), shuffle by song or album, repeat, sleep timer, lyrics (`.lrc` and tags).
+- Gapless, crossfade (up to 12 s), shuffle by song or album, repeat, sleep timer, lyrics (`.lrc`, tags and, when turned on, LRCLIB online).
 - Five-band equalizer with presets, 48 AutoEq profiles and own `ParametricEQ.txt`, one equalizer per output;
   Normalize Volume (ReplayGain), balance, three headphone levels, DAC filter.
 - Internal speaker when nothing is plugged in; the music moves to headphones when they are.
@@ -109,7 +109,7 @@ features that are in releases but tried on few players; they get Fixes, not grow
 - **Early:** the skin store (**Get Skins**, the gallery and submission on the website), added before 1.0 by the owner's
   decision of 2026-12-28 ([how it works](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/SKIN-STORE.md)). No
   ratings, accounts or uploads from the player.
-- **Early:** apps and the app store (**Get Apps**), by the owner's decision of 2026-12-29
+- **Early:** apps and the app store (**Get Apps**, with search and categories), by the owner's decisions of 2026-12-29 and 2027-01-01
   ([how it works](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/APP-STORE.md)). No ratings, accounts or payments.
 - Home order, Cover Flow on/off, wrap-around lists, wheel click, haptic ticks, button layouts (In Menus, On Now
   Playing, Screen Off), Hold Time, Smooth Scrolling, brightness and Screen Off After.

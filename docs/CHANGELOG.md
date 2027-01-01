@@ -9,6 +9,13 @@ against the [feature baseline](FEATURE-BASELINE.md).
 
 | Release | Date | Build | Sequence | What it brought |
 | --- | --- | --- | --- | --- |
+| [10.4.7](validation/Y2-LINUX-1.0-BETA-10.4.7.md) | 2027-01-01 | 376 | 28100 | Get Apps with search, categories and pictures; no break in the music when the next song opens slowly |
+| [10.4.6](validation/Y2-LINUX-1.0-BETA-10.4.6.md) | 2027-01-01 | 375 | 28000 | One rule for the covers of music, audiobooks, podcasts and videos; the cover moves between Home and Now Playing |
+| [10.4.5](validation/Y2-LINUX-1.0-BETA-10.4.5.md) | 2026-12-31 | 372 | 27700 | A new Lyrics page: it looks like Now Playing, and you can play from a line |
+| [10.4.4](validation/Y2-LINUX-1.0-BETA-10.4.4.md) | 2026-12-31 | 371 | 27600 | Fixes: Recently Added goes by when a song came to the player, the SD card's USB drive switch stays as set, the Lowercase skin |
+| [10.4.3](validation/Y2-LINUX-1.0-BETA-10.4.3.md) | 2026-12-31 | 369 | 27400 | Find Lyrics Online: lyrics from LRCLIB for songs that bring none |
+| [10.4.2](validation/Y2-LINUX-1.0-BETA-10.4.2.md) | 2026-12-31 | 368 | 27300 | Error reports that say more: the log before a crash is kept, more faults report themselves, Mark a Problem, Weekly Summary |
+| [10.4.1](validation/Y2-LINUX-1.0-BETA-10.4.1.md) | 2026-12-31 | 364 | 26900 | Fix: the display starts reliably, which also caused freezes and undone updates; audiobooks open faster |
 | [10.4](validation/Y2-LINUX-1.0-BETA-10.4.md) | 2026-12-30 | 363 | 26800 | [For You](FOR-YOU.md): mixes from your own music, made from what you play |
 | [10.3.2](validation/Y2-LINUX-1.0-BETA-10.3.2.md) | 2026-12-30 | 361 | 26600 | Fix: a computer can open empty folders over USB again, so copying a folder no longer fails on them |
 | [10.3.1](validation/Y2-LINUX-1.0-BETA-10.3.1.md) | 2026-12-30 | 360 | 26500 | The same settings pages everywhere and in every skin; Get Skins is a gallery |
